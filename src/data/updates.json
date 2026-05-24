@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "CBIC notifies changes in GST rates effective from April 2025",
+    "date": "2025-04-15",
+    "category": "GST Updates",
+    "summary": "The Central Board of Indirect Taxes and Customs has notified revised GST rates for several goods and services categories effective from April 1, 2025."
+  },
+  {
+    "id": 2,
+    "title": "New ITR Forms for AY 2025-26 released by CBDT",
+    "date": "2025-04-10",
+    "category": "Income Tax Updates",
+    "summary": "CBDT has released new ITR forms for Assessment Year 2025-26 with significant changes in disclosure requirements and simplified filing procedures."
+  },
+  {
+    "id": 3,
+    "title": "MCA introduces V4 version of Company Forms",
+    "date": "2025-04-08",
+    "category": "MCA Circulars",
+    "summary": "Ministry of Corporate Affairs has introduced V4 versions of key company forms with enhanced digital verification requirements."
+  },
+  {
+    "id": 4,
+    "title": "GST Annual Return due date extended to June 30, 2025",
+    "date": "2025-04-05",
+    "category": "Due Date Reminders",
+    "summary": "The government has extended the due date for filing GSTR-9 and GSTR-9C for FY 2024-25 to June 30, 2025."
+  },
+  {
+    "id": 5,
+    "title": "Union Budget 2025-26: Key highlights for taxpayers",
+    "date": "2025-02-01",
+    "category": "Budget Highlights",
+    "summary": "Major tax reforms announced including revised income tax slabs, enhanced deductions, and simplified compliance framework."
+  },
+  {
+    "id": 6,
+    "title": "TDS on immovable property transactions - Revised thresholds",
+    "date": "2025-03-28",
+    "category": "Income Tax Updates",
+    "summary": "CBDT has revised the TDS threshold for immovable property transactions under Section 194-IA with effect from April 2025."
+  },
+  {
+    "id": 7,
+    "title": "GSTN enables auto-population of GSTR-3B from GSTR-1",
+    "date": "2025-03-20",
+    "category": "GST Updates",
+    "summary": "GST Network has enabled auto-population of GSTR-3B liability from GSTR-1, reducing filing errors and improving accuracy."
+  },
+  {
+    "id": 8,
+    "title": "MCA mandates XBRL filing for all companies",
+    "date": "2025-03-15",
+    "category": "MCA Circulars",
+    "summary": "All companies are now required to file financial statements in XBRL format, including small companies previously exempted."
+  },
+  {
+    "id": 9,
+    "title": "Advance Tax Installment - June 15 Deadline Reminder",
+    "date": "2025-03-10",
+    "category": "Due Date Reminders",
+    "summary": "First installment of advance tax for FY 2025-26 is due by June 15, 2025. At least 15% of estimated tax liability must be paid."
+  },
+  {
+    "id": 10,
+    "title": "Standard Deduction increased to Rs. 1,00,000 from FY 2025-26",
+    "date": "2025-02-01",
+    "category": "Budget Highlights",
+    "summary": "In a significant relief for salaried taxpayers, the standard deduction has been increased from Rs. 75,000 to Rs. 1,00,000."
+  }
+]

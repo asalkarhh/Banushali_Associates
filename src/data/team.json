@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "CA Rajesh Banushali",
+    "designation": "Managing Partner",
+    "qualification": "FCA, DISA",
+    "experience": "35+ Years",
+    "specialization": "Audit & Taxation",
+    "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&crop=face"
+  },
+  {
+    "id": 2,
+    "name": "CA Priya Banushali",
+    "designation": "Senior Partner",
+    "qualification": "ACA, LLB",
+    "experience": "25+ Years",
+    "specialization": "Company Law & Compliance",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face"
+  },
+  {
+    "id": 3,
+    "name": "CA Amit Sharma",
+    "designation": "Partner",
+    "qualification": "FCA, CPA",
+    "experience": "20+ Years",
+    "specialization": "International Taxation",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face"
+  },
+  {
+    "id": 4,
+    "name": "CA Neha Desai",
+    "designation": "Partner",
+    "qualification": "ACA, CS",
+    "experience": "18+ Years",
+    "specialization": "GST & Indirect Tax",
+    "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=face"
+  },
+  {
+    "id": 5,
+    "name": "CA Vikram Patel",
+    "designation": "Associate Partner",
+    "qualification": "ACA, CISA",
+    "experience": "15+ Years",
+    "specialization": "Audit & Assurance",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face"
+  },
+  {
+    "id": 6,
+    "name": "CA Sneha Kulkarni",
+    "designation": "Associate Partner",
+    "qualification": "ACA, MBA",
+    "experience": "12+ Years",
+    "specialization": "Business Advisory",
+    "image": "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400&h=400&fit=crop&crop=face"
+  }
+]

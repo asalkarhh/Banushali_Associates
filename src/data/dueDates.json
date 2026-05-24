@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "GSTR-3B Filing",
+    "category": "GST",
+    "dueDate": "20th of every month",
+    "description": "Monthly GST return for reporting summary of outward supplies, input tax credit, and net tax payable.",
+    "status": "upcoming",
+    "icon": "ReceiptIndianRupee"
+  },
+  {
+    "id": 2,
+    "title": "GSTR-1 Filing",
+    "category": "GST",
+    "dueDate": "11th of every month",
+    "description": "Monthly return for reporting details of outward supplies of goods or services.",
+    "status": "upcoming",
+    "icon": "FileText"
+  },
+  {
+    "id": 3,
+    "title": "TDS Return (Form 24Q/26Q)",
+    "category": "TDS",
+    "dueDate": "31st July 2025",
+    "description": "Quarterly TDS return filing for Q1 (April-June) of FY 2025-26.",
+    "status": "upcoming",
+    "icon": "FileCheck"
+  },
+  {
+    "id": 4,
+    "title": "Income Tax Return",
+    "category": "Income Tax",
+    "dueDate": "31st July 2025",
+    "description": "Due date for filing ITR for individuals and non-audit cases for AY 2025-26.",
+    "status": "critical",
+    "icon": "Landmark"
+  },
+  {
+    "id": 5,
+    "title": "Advance Tax - 1st Installment",
+    "category": "Income Tax",
+    "dueDate": "15th June 2025",
+    "description": "First installment of advance tax (15% of estimated tax liability) for FY 2025-26.",
+    "status": "critical",
+    "icon": "IndianRupee"
+  },
+  {
+    "id": 6,
+    "title": "ROC Annual Return (MGT-7)",
+    "category": "ROC",
+    "dueDate": "28th November 2025",
+    "description": "Annual return filing with Registrar of Companies within 60 days from AGM date.",
+    "status": "upcoming",
+    "icon": "ClipboardList"
+  },
+  {
+    "id": 7,
+    "title": "Director KYC (DIR-3 KYC)",
+    "category": "ROC",
+    "dueDate": "30th September 2025",
+    "description": "Annual KYC update for all directors holding DIN, mandatory for all companies.",
+    "status": "upcoming",
+    "icon": "UserCheck"
+  },
+  {
+    "id": 8,
+    "title": "GST Annual Return (GSTR-9)",
+    "category": "GST",
+    "dueDate": "30th June 2025",
+    "description": "Annual return under GST for FY 2024-25 with reconciliation statement.",
+    "status": "critical",
+    "icon": "FileSpreadsheet"
+  }
+]

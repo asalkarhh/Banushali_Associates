@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Suresh Mehta",
+    "company": "Mehta Industries Pvt. Ltd.",
+    "designation": "Managing Director",
+    "text": "We have been associated with Banushali & Associates for over 15 years. Their expertise in taxation and compliance has been invaluable for our business growth. Truly a top-tier CA firm.",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "name": "Anita Kapoor",
+    "company": "Kapoor Exports Ltd.",
+    "designation": "CEO",
+    "text": "Outstanding professional service. Their team handled our international taxation matters with great precision. The advisory on DTAA and transfer pricing saved us significant costs.",
+    "rating": 5
+  },
+  {
+    "id": 3,
+    "name": "Rakesh Jain",
+    "company": "Jain Group of Companies",
+    "designation": "Chairman",
+    "text": "Banushali & Associates has been our trusted advisor for all statutory and compliance matters. Their proactive approach and deep knowledge of company law is remarkable.",
+    "rating": 5
+  },
+  {
+    "id": 4,
+    "name": "Prerna Shah",
+    "company": "TechStart Solutions",
+    "designation": "Founder & CEO",
+    "text": "As a startup, we needed a CA firm that understands our unique challenges. Their startup advisory team guided us through DPIIT registration, compliance setup, and fundraising seamlessly.",
+    "rating": 5
+  },
+  {
+    "id": 5,
+    "name": "Deepak Agarwal",
+    "company": "Agarwal Real Estate Group",
+    "designation": "Director",
+    "text": "Their GST consultancy has been exceptional. They helped us navigate complex GST provisions for real estate and ensured 100% compliance across all our projects.",
+    "rating": 5
+  }
+]

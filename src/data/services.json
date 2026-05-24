@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "GST Consultancy",
+    "icon": "ReceiptIndianRupee",
+    "description": "Comprehensive GST registration, return filing, refund claims, and advisory services for seamless compliance."
+  },
+  {
+    "id": 2,
+    "title": "Income Tax",
+    "icon": "Landmark",
+    "description": "Expert income tax planning, return filing, assessment representation, and litigation support for individuals and businesses."
+  },
+  {
+    "id": 3,
+    "title": "Audit & Assurance",
+    "icon": "ShieldCheck",
+    "description": "Statutory audits, internal audits, tax audits, and concurrent audits with meticulous attention to detail."
+  },
+  {
+    "id": 4,
+    "title": "Company Law",
+    "icon": "Scale",
+    "description": "Company incorporation, compliance management, board resolutions, and regulatory advisory services."
+  },
+  {
+    "id": 5,
+    "title": "MCA Compliance",
+    "icon": "FileCheck",
+    "description": "Annual filings, director KYC, charge management, and complete MCA compliance solutions."
+  },
+  {
+    "id": 6,
+    "title": "International Taxation",
+    "icon": "Globe",
+    "description": "Transfer pricing, DTAA advisory, FEMA compliance, and cross-border transaction structuring."
+  },
+  {
+    "id": 7,
+    "title": "Business Advisory",
+    "icon": "TrendingUp",
+    "description": "Strategic business planning, financial restructuring, valuations, and management consulting."
+  },
+  {
+    "id": 8,
+    "title": "Startup Advisory",
+    "icon": "Rocket",
+    "description": "Startup registration, DPIIT recognition, funding advisory, and compliance setup for new ventures."
+  },
+  {
+    "id": 9,
+    "title": "Accounting Services",
+    "icon": "Calculator",
+    "description": "Bookkeeping, payroll processing, financial reporting, and virtual CFO services."
+  },
+  {
+    "id": 10,
+    "title": "ROC Compliance",
+    "icon": "ClipboardList",
+    "description": "ROC annual returns, event-based filings, LLP compliance, and registrar correspondence."
+  }
+]
